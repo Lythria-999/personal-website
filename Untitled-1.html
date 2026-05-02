@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lira Rebamontan - Personal Website</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #fff5f9;
+      color: #333;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: #ff80ab; /* lighter pink */
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 { font-size: 1.8rem; font-weight: bold; }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover { color: #ffe6f0; }
+
+    .hero {
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      background: linear-gradient(135deg, #ffc1e3, #ff80ab);
+      color: #fff;
+      padding: 2rem;
+      position: relative;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .hero img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      margin-bottom: 1rem;
+      object-fit: cover;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+      animation: bounceIn 1.5s ease;
+    }
+
+    .hero h2 { font-size: 2.8rem; margin-bottom: 1rem; animation: slideUp 1.5s ease; }
+    .hero p { font-size: 1.2rem; max-width: 600px; animation: slideUp 2s ease; }
+
+    .hero .btn {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.8rem 1.5rem;
+      background: #fff;
+      color: #ff4081;
+      font-weight: bold;
+      border-radius: 30px;
+      text-decoration: none;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: all 0.3s ease;
+    }
+
+    .hero .btn:hover {
+      background: #ff4081;
+      color: #fff;
+      transform: scale(1.05);
+    }
+
+    .container {
+      padding: 3rem 2rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(255,128,171,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      border-top: 5px solid #ff80ab;
+      animation: fadeInUp 1.5s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) rotate(-1deg);
+      box-shadow: 0 10px 18px rgba(255,128,171,0.3);
+    }
+
+    .card h3 {
+      color: #ff4081;
+      margin-bottom: 1rem;
+    }
+
+    footer {
+      background: #ff80ab;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      font-weight: 500;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes bounceIn {
+      0% { transform: scale(0.5); opacity: 0; }
+      60% { transform: scale(1.1); opacity: 1; }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { transform: translateY(40px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Lira Rebamontan</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <!-- Replace profile.jpg with your actual photo -->
+    <img src="profile.jpg" alt="Lira Rebamontan Profile Photo">
+    <h2>Hello, I'm Lira Rebamontan</h2>
+    <p>Creative designer, problem solver, and lover of modern aesthetics. Welcome to my world of ideas and innovation!</p>
+    <!-- Clickable Resume Button -->
+    <a href="resume.pdf" class="btn" target="_blank">Download Resume</a>
+  </section>
+
+  <section id="about" class="container">
+    <div class="card">
+      <h3>About Me</h3>
+      <p>
+        I’m Lira Rebamontan, a creative thinker with a love for design and innovation. 
+        I enjoy building modern, user-friendly websites and exploring new ideas that 
+        make life simpler and more engaging.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="container">
+    <div class="card">
+      <h3>Web Design</h3>
+      <p>Crafting clean, responsive layouts with HTML, CSS, and modern design principles.</p>
+    </div>
+    <div class="card">
+      <h3>Creativity</h3>
+      <p>Strong eye for aesthetics, blending functionality with visual appeal.</p>
+    </div>
+    <div class="card">
+      <h3>Problem Solving</h3>
+      <p>Approaching challenges with innovative solutions and adaptability.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="container">
+    <div class="card">
+      <h3>Contact</h3>
+      <p>Email: lira.rebamontan@example.com</p>
+      <p>Location: Calamba, Philippines</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Lira Rebamontan. Designed with ❤️ and creativity.</p>
+  </footer>
+</body>
+</html>
